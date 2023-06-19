@@ -2,4 +2,4 @@ Welcome to the wiki-docs-sync wiki!
 
 Sync this change!
 
-Update.
+Update. Change.
